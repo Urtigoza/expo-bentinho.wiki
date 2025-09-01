@@ -28,4 +28,4 @@ Assim que eles entram no beco, Chaos começa a ver uma neblina saindo dos cantos
 Maya então o segue para a saída do beco e chegam em um portão metálico e grande.
 
 Caminho mais longo (aqui ele ganhara mais foco, razão, armas, confiança e experiência em batalhas)
--Chaos e a mulher seguem pelo caminho maior, por ser maior o 
+-Chaos e a mulher seguem pelo caminho maior, por ser maior eles encontram diversas casas pelo caminho. Mesmo os dois tentando ignorar um pouco delas, eles acabam se cansando em determinado momento
