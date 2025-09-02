@@ -49,7 +49,7 @@ Seu Francisco reconhece Chaoscifer por causa dos panfletos e jornais jogados do 
 * caminho 1° (longo):
 Do outro lado do portão há um grupo de Serafins. May diz para Chaos se preparar para lutar, ela pega seu arco e flecha e dá um tiro na testa de um Serafin. Chaosifer dá cobertura e ambos lutam em sincronia (+2 pontos experiencia).
 
-*Após derrotarem o grupo um serafin peculiar aparece, ele é um olho gigante com asas angelicais, com presença perturbadora, ele diz: "Nem todo passo ao lado ilumina o caminho, alguns apenas alongam" O serafin volta para o outro lado do portão e desaparesse Chaocifer então, fica sem entender e olha para May e a pergunta "você entendeu o que ele quis dizer?" May fica em silêncio olhando passa o chão e em poucos segundos encara com uma expressão fria e seria "Talvez meus passos não iluminem se caminho..." 
+Após derrotarem o grupo um serafin peculiar aparece, ele é um olho gigante com asas angelicais, com presença perturbadora, ele diz: "Nem todo passo ao lado ilumina o caminho, alguns apenas alongam" O serafin volta para o outro lado do portão e desaparesse Chaocifer então, fica sem entender e olha para May e a pergunta "você entendeu o que ele quis dizer?" May fica em silêncio olhando passa o chão e em poucos segundos encara com uma expressão fria e seria "Talvez meus passos não iluminem se caminho..." 
 
 * caminho 2°(curto):
 Do outro lado do portão há um grupo de Serafins. Chaos já parte pra batalha sem pensar duas vezes, por falta de foco é atingido por uma flecha, mas não consegue ver de onde veio (-20 de vida) ele continua a luta com a ajuda de May.
