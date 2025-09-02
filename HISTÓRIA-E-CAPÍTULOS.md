@@ -39,3 +39,21 @@ Seu Francisco reconhece Chaoscifer por causa dos panfletos e jornais jogados do 
 - Seu Francisco dá algumas armas e roupas para Chaoscifer e May e então, eles partem para o destino final como gato preto que ainda sim continuava com eles.
 - Chaoscifer ganha uma espada, uma arma de fogo, e uma regata com uma camiseta de compressão e May ganha um canivete.
 - No fim deste percurso eles derrotam alguns ladrões deixando as casas naquele local mais seguro (+2 de confiança no submundo), assim que chegam em seu destino, percebem um portão grande e matálico.
+
+4ª capítulo:
+
+* O gato passa pelo portão e Chaosifer e May não entendem e apenas fica em silencio, May quebre o silêncio perguntando; "O que fazemos agora?"
+
+*Neste momento o portão abre 
+
+* caminho 1° (longo):
+Do outro lado do portão há um grupo de Serafins. May diz para Chaos se preparar para lutar, ela pega seu arco e flecha e dá um tiro na testa de um Serafin. Chaosifer dá cobertura e ambos lutam em sincronia (+2 pontos experiencia).
+
+*Após derrotarem o grupo um serafin peculiar aparece, ele é um olho gigante com asas angelicais, com presença perturbadora, ele diz: "Nem todo passo ao lado ilumina o caminho, alguns apenas alongam" O serafin volta para o outro lado do portão e desaparesse Chaocifer então, fica sem entender e olha para May e a pergunta "você entendeu o que ele quis dizer?" May fica em silêncio olhando passa o chão e em poucos segundos encara com uma expressão fria e seria "Talvez meus passos não iluminem se caminho..." 
+
+* caminho 2°(curto):
+Do outro lado do portão há um grupo de Serafins. Chaos já parte pra batalha sem pensar duas vezes, por falta de foco é atingido por uma flecha, mas não consegue ver de onde veio (-20 de vida) ele continua a luta com a ajuda de May.
+
+*Após derrotarem o grupo, um serafin peculiar aparece, ele é um olho gigante com asas angelicais e uma presença perturbadora. "Nem toso passo as lado ilumina o caminho, alguns apenas alongam as sombras..." ele diz. Chaos responde: "Você não sabe de nada, deixa que eu cuido com quem ando!"
+
+*O sefins parece se ofender mas sai mesmo sem atacar. Então depois deles derrotarem o grupo de serafins e May aparece por tras de Chaos, pondo uma faca em seu pescoço dizendo "se não entendeu seu inutil. Meus passos não iluminam seu caminho..."
