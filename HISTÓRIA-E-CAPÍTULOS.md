@@ -44,7 +44,7 @@ Seu Francisco reconhece Chaoscifer por causa dos panfletos e jornais jogados do 
 
 * O gato passa pelo portão e Chaosifer e May não entendem e apenas fica em silencio, May quebre o silêncio perguntando; "O que fazemos agora?"
 
-*Neste momento o portão abre 
+* Neste momento o portão abre 
 
 * caminho 1° (longo):
 Do outro lado do portão há um grupo de Serafins. May diz para Chaos se preparar para lutar, ela pega seu arco e flecha e dá um tiro na testa de um Serafin. Chaosifer dá cobertura e ambos lutam em sincronia (+2 pontos experiencia).
@@ -54,6 +54,6 @@ Do outro lado do portão há um grupo de Serafins. May diz para Chaos se prepara
 * caminho 2°(curto):
 Do outro lado do portão há um grupo de Serafins. Chaos já parte pra batalha sem pensar duas vezes, por falta de foco é atingido por uma flecha, mas não consegue ver de onde veio (-20 de vida) ele continua a luta com a ajuda de May.
 
-*Após derrotarem o grupo, um serafin peculiar aparece, ele é um olho gigante com asas angelicais e uma presença perturbadora. "Nem toso passo as lado ilumina o caminho, alguns apenas alongam as sombras..." ele diz. Chaos responde: "Você não sabe de nada, deixa que eu cuido com quem ando!"
+* Após derrotarem o grupo, um serafin peculiar aparece, ele é um olho gigante com asas angelicais e uma presença perturbadora. "Nem toso passo as lado ilumina o caminho, alguns apenas alongam as sombras..." ele diz. Chaos responde: "Você não sabe de nada, deixa que eu cuido com quem ando!"
 
-*O sefins parece se ofender mas sai mesmo sem atacar. Então depois deles derrotarem o grupo de serafins e May aparece por tras de Chaos, pondo uma faca em seu pescoço dizendo "se não entendeu seu inutil. Meus passos não iluminam seu caminho..."
+* O sefins parece se ofender mas sai mesmo sem atacar. Então depois deles derrotarem o grupo de serafins e May aparece por tras de Chaos, pondo uma faca em seu pescoço dizendo "se não entendeu seu inutil. Meus passos não iluminam seu caminho..."
