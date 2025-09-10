@@ -11,7 +11,7 @@ Novamente sua escolha; 1ª opção, falar com a moça e perguntar ''seguimos ele
 
 2ª capítulo:
 
-- O gato segue para um lugar escuro e estreito, Chaos excita em entrar no beco escuro, então a mulher comentar: ''Você quer seguir pelo caminho mais longo ou cortar o caminho? Pelo caminho mais longo, vamos demorar em média 8 horas para chegar no lugar aonde estamos indo, se cortarmos o caminho chegaremos em menos de 6 horas.''
+- O gato segue para um lugar escuro e estreito, Chaos hesita em entrar no beco escuro, então a mulher comentar: ''Você quer seguir pelo caminho mais longo ou cortar o caminho? Pelo caminho mais longo, vamos demorar em média 8 horas para chegar no lugar aonde estamos indo, se cortarmos o caminho chegaremos em menos de 6 horas.''
 INTERAÇÃO COM O JOGADOR:
 Novamente sua escolha; 1ª opção, seguir o caminho mais longo (Você conseguirá mais leveis e alguns itens a mais)
 2ª opção, cortar o caminho pelo beco (está escolha fará com que o sujeito passe por problemas maiores, porém ganhará mais experiência)
@@ -57,3 +57,22 @@ Do outro lado do portão há um grupo de Serafins. Chaos já parte pra batalha s
 * Após derrotarem o grupo, um serafin peculiar aparece, ele é um olho gigante com asas angelicais e uma presença perturbadora. "Nem toso passo as lado ilumina o caminho, alguns apenas alongam as sombras..." ele diz. Chaos responde: "Você não sabe de nada, deixa que eu cuido com quem ando!"
 
 * O sefins parece se ofender mas sai mesmo sem atacar. Então depois deles derrotarem o grupo de serafins e May aparece por tras de Chaos, pondo uma faca em seu pescoço dizendo "se não entendeu seu inutil. Meus passos não iluminam seu caminho..."
+
+5ª capítulo:
+
+* caminho 1°(longo):
+
+- Chaoscifer fala para May ''Você é melhor que isso'', ''Eu confiei em você.'' Enquanto isso, May o atacava com diversos golpes e Chaoscifer com sua agilidade consegue desviar de todos, se recuando enquanto conversava com May ''você sabe como os sserafins são. Você não precisa se juntar a eles.'' Eles continuam em uma batalha difícil, pois Chaoscifer em todo momento se recusa a machucar May. 
+- No fim, May se arrepende de seus atos, de ter se juntado com os Serafins e acaba chorando nos braços de Chaoscifer, eles se abraçam de forma amigável e acabam voltando para o mundo superior juntos após derrotarem todos os Serafins.
+
+* caminho 2°(curto):
+
+- Chaoscifer se sente traído e com muita raiva, suas asas que foram cortas enquanto ainda era um instrumento dos superiores, agora cresceram, jogando May para longe (-17 vida May)
+
+- Chaoscifer usa suas novas asas para dar um impulso e atacar May (-28 vida may) Ela atira uma flecha contra Chaoscifer e o acerta. (-20 de vida)
+
+- Assim, eles continuam por longos minutos em uma batalha intensa, mas, como Chaoscifer estava agindo por impulso acaba tomando mais golpes ao em vez de acertar. May com toda sua habilidade e agilidade sabendo que Chaos estava agindo por puro ódio e raiva, o provocava e acaba acertando alguns golpes mais fatais.
+
+- Em um desses golpes, May acaba desmaiando Chaoscifer ainda no ar com seu ar e flecha, fazendo a acreditar que o matou. Mas, antes de ir embora ela fala ''você nunca deveria ter nascido 'maninho'.'' E assim, sai do local.
+
+- Chaoscifer conseguiu escutar mas não tinha forças alguma para revidar, ele continuou desacordado, por alguns minutos e assim que acordou sentia apenas raiva, angústia, tristeza e rancor. Logo, ninguém nunca mais ouviu falar do ''Chaoscifer o futuro da superioridade.''
